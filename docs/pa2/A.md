@@ -1,0 +1,34 @@
+# A. Software requirements specification
+
+The teacher can register, take a diagnostic or open a lesson directly, practise and read feedback. The administrator publishes versions and reviews work. The first ten FRs cover both paths. Each row requires every condition in its test to pass. An unexecuted test remains open.
+
+The IDs and priorities follow [the original specification](../requirements.csv). Sketch 2 adds explicit checks to those IDs. PA1 marks a retained requirement without a direct Sketch 2 number. The three topics are digital resources, online assessment and responsible resource management. No certification, pupil accounts, external LMS integration or AI tutor.
+
+| ID | Type | Priority | Title | Pass if | Test | Sketch |
+|---|---|---|---|---|---|---|
+| FR01 | Functional | Must | Account access and roles | Register a teacher, sign in both roles, then log out. Only an invited administrator reaches admin actions. A logged-out token returns 401 and a teacher admin call returns 403. Inspect the database for salted password hashes and zero readable passwords. | TC01 | R1 |
+| NFR06 | Quality | Must | Reproducibility | On a clean checkout, follow the example configuration to migrate, seed two teachers and one admin, then run tests with zero failures. No secret or private fixture is tracked. | TC11 | PA1 |
+| NFR07 | Quality | Must | Privacy | Inspect schema, forms and exports against the account and learning field list. No pupil fields or contact keys in research data. Block pilot collection until retention and consent rules are documented. | TC07 | R12 |
+| FR02 | Functional | Must | Initial assessment | Serve nine distinct scenarios, three per module, plus three confidence prompts. Omit one answer and expect a field error with no save. Reject duplicate IDs, stale versions and invalid choices. Keep the answer key on the server. | TC02 | R2 R3 |
+| FR03 | Functional | Must | Scores and history | Show the owner a dated attempt with answers, three scores out of three, content and rule versions and separate confidence. Changing only confidence leaves scores unchanged. Repeating a key and payload returns the original ID. | TC02 | R4 |
+| NFR05 | Quality | Must | Data integrity | Two simultaneous identical saves create one attempt and event. Changed data under the same key returns 409. A failed event leaves neither row. Repeated progress updates leave one state per teacher and module. | TC10 | R4 R15 |
+| FR04 | Functional | Must | Explainable recommendation | Choose the lowest incomplete score, break ties M1 then M2 then M3, show topic and score and allow another choice. No attempt opens the catalogue without a personal claim. All complete offers review. | TC03 | R5 R6 |
+| FR05 | Functional | Must | Three learning modules | Without an attempt, open all three published modules. Each shows objective, competence reference, lesson, example, task and completion rule. No draft appears. | TC04 | R6 R7 |
+| FR09 | Functional | Must | Content administration | An administrator creates and edits a draft and publishes v2. A new session opens v2. Earlier attempts and submissions still show their original question, content and rubric versions. | TC04 | R11 |
+| FR06 | Functional | Must | Practical submission | Save and edit text with and without an HTTPS link. Reject empty submissions and flag invalid links. A failed save shows an error, preserves text and link on screen and permits retry. Successful submission enters review. | TC05 | R8 R15 |
+| FR07 | Functional | Must | Rubric feedback | An administrator enters four integer marks from 0 to 2 and a required comment. Reject an invalid mark or missing comment. Accept or request revision. Only the owning teacher sees their feedback among teachers. | TC06 | R9 |
+| FR08 | Functional | Must | Progress | Observe not started, in progress, awaiting review, revision needed and completed across reloads. Require lesson steps plus acceptance. Resubmission invalidates old acceptance. | TC06 | R10 |
+| FR10 | Functional | Must | Data control | Export only the requesting teacher’s assessments and submissions. Request deletion. After administrator processing under the agreed policy, verify removal of linked personal records and a content-free log entry. | TC07 | R12 |
+| NFR01 | Quality | Must | Access control | For every protected route test anonymous, two teachers and admin against its role list. No cross-teacher read or write succeeds. Denied probes disclose no record and cause no mutation. | TC01 | R13 |
+| NFR02 | Quality | Must | Accessibility | Complete diagnostic, lesson, practice, progress, publish and review by keyboard. Every field has a programmatic label, focus stays visible and errors identify the field and are announced. Zero traps. | TC08 | R14 |
+| NFR03 | Quality | Must | Responsive layout | At 360, 768 and 1280 CSS pixels all core pages have scrollWidth ≤ clientWidth. At 200% zoom no control or error becomes unreachable or clipped. | TC08 | R14 |
+| FR11 | Functional | Should | Resume and recover | Reopen a saved draft after logout and login. On failure show no success, retain input and retry unchanged. FR06 already requires same-page recovery. | TC05 | R15 |
+| FR12 | Functional | Should | Pilot export | Only an authorised administrator can export consented pseudonyms with form and task versions, condition, scores and timestamps. Exclude contact keys, withdrawn and non-consenting records. | TC07 | R12 |
+| NFR04 | Quality | Should | Performance target | Record staging specs and seed 100 accounts. After warm-up run 20 sessions for 5 min. Require API p95 below 1 s and unexpected errors below 1%. Report p50 and failures. On three cold loads each at 1 Mbps and 150 ms RTT require usable catalogue and lesson text within 5 s every time. | TC09 | R15 |
+| NFR08 | Quality | Should | Recovery | Restore a staging backup into an isolated database in at most 60 min. Compare row counts and verify zero orphaned references. Record elapsed time. | TC10 | PA1 |
+
+## Test protocol
+
+Use the methods in [TC01–TC11](../test-plan.csv) and the extra assertions above. Reset fixtures between cases. Use two synthetic teachers, one invited administrator, v1/v2 content, separate consent flags and new request keys except on replay. Capture observed versus expected values and a defect ID for each failure. TC07 also inspects the field list and deletion log. TC09 times first readable lesson text from navigation with cache disabled. TC10 covers both atomic writes and separate backup restoration. Check keyboard operation, visible focus, labels and error identification against selected [WCAG 2.2](https://www.w3.org/TR/WCAG22/) criteria 2.1.1, 2.4.7, 3.3.1 and 3.3.2.
+
+FR06 covers retry in the current page. FR11 adds recovery after sign-out. NFR04 includes the slow link goal as a Should. Pilot export stays disabled until FR12 passes. [F](F.md) covers only part of TC01, TC02 and TC10. The earlier domain checks support TC02 and TC03.

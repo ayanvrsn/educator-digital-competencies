@@ -1,0 +1,51 @@
+<!doctype html>
+<!-- WebUI: local synthetic form -->
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Educator PA2 | Assessment save</title>
+<style>
+body{font:17px/1.5 system-ui;color:#172a31;background:#f6f8f8;margin:0}main{max-width:720px;margin:1.75rem auto;padding:0 1rem}label{display:block;margin:.7rem 0}fieldset{border:0;padding:1rem;background:#fff;margin:1rem 0}input,button,select{font:inherit;padding:.4rem .65rem;max-width:100%}select{width:100%}button{cursor:pointer;margin:.25rem}#token{width:min(93%,35rem)}#status{white-space:pre-wrap;overflow-wrap:anywhere}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #2a7291}
+</style>
+<main><p>PA2 / SYNTHETIC DATA ONLY</p><h1>Diagnostic save and retry</h1>
+<p>This is the local proof of concept, not the teacher portal. A failed save leaves your answers on this page; do not reload while retrying.</p>
+<label>Demo session token <input id="token" type="password" autocomplete="off"></label>
+<button id="load" type="button">Load questionnaire</button>
+<form id="answers"></form>
+<pre id="status" role="status" aria-live="polite"></pre>
+</main>
+<script>
+const form=document.querySelector('#answers'), token=document.querySelector('#token'), statusEl=document.querySelector('#status'), loadBtn=document.querySelector('#load');
+let questionnaire, lastRequest;
+function report(msg){statusEl.textContent=msg;}
+function auth(){return {Authorization:'Bearer '+token.value.trim()};}
+function select(id,label,choices){
+  const wrap=document.createElement('label'); wrap.textContent=label;
+  const el=document.createElement('select'); el.name=id; el.required=true;
+  el.add(new Option('Select an answer',''));
+  choices.forEach(([key,caption])=>el.add(new Option(caption,key)));
+  wrap.append(el); return wrap;
+}
+loadBtn.addEventListener('click',async()=>{
+  try {
+    const r=await fetch('/questionnaire',{headers:auth()});
+    if(!r.ok) return report('Questionnaire unavailable: '+r.status);
+    questionnaire=await r.json(); lastRequest=null; form.replaceChildren();
+    for(const q of questionnaire.questions) form.append(select(q.id,q.prompt,q.options.map((v,i)=>[String(i),v])));
+    for(const id of ['M1','M2','M3']) form.append(select(id,'Confidence for '+id,[['1','1 — not sure'],['2','2 — somewhat sure'],['3','3 — sure']]));
+    const button=document.createElement('button'); button.type='submit'; button.textContent='Save / retry unchanged'; form.append(button);
+    report('Loaded '+questionnaire.questions.length+' questions.');
+  } catch {report('Could not load. Existing answers were not cleared.');}
+});
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const values = new FormData(form);
+  const body=JSON.stringify({contentVersion:questionnaire.contentVersion,answers:questionnaire.questions.map(q=>({questionId:q.id,optionIndex:Number(values.get(q.id))})),confidence:Object.fromEntries(['M1','M2','M3'].map(id=>[id,Number(values.get(id))]))});
+  const identity=token.value.trim();
+  if (!lastRequest || body!==lastRequest.body || identity!==lastRequest.identity) lastRequest={body,identity,key:crypto.randomUUID()};
+  try {
+    const r=await fetch('/attempts',{method:'POST',headers:{...auth(),'Content-Type':'application/json','Idempotency-Key':lastRequest.key},body});
+    const result=await r.json();
+    if(!r.ok) return report('Not saved: '+(result.error||r.status)+' Answers remain available to retry.');
+    report((r.status===201?'Saved':'Existing save confirmed')+' · '+result.id+'\n'+result.recommendation.reason);
+  } catch {report('Save not confirmed. Your answers remain available. Retry without editing.');}
+});
+</script></html>

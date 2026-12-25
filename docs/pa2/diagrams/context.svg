@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="390" viewBox="0 0 1040 390"><defs><marker id="a" orient="auto" markerWidth="8" markerHeight="8" refX="7" refY="3"><path d="M0,0L7,3L0,6Z"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="520.0" y="33" font-family="Arial,sans-serif" font-weight="700" font-size="26" text-anchor="middle">C4 context / Educator application</text>
+<rect x="15.0" y="75" width="240" height="82" fill="white" stroke="black" stroke-width="2"/>
+<text x="135" y="107.76" font-family="Arial,sans-serif" font-weight="700" font-size="22" text-anchor="middle">Teacher</text>
+<text x="135" y="139.76" font-family="Arial,sans-serif" font-weight="400" font-size="22" text-anchor="middle">Person</text>
+<rect x="15.0" y="242" width="240" height="82" fill="white" stroke="black" stroke-width="2"/>
+<text x="135" y="274.76" font-family="Arial,sans-serif" font-weight="700" font-size="22" text-anchor="middle">Administrator</text>
+<text x="135" y="306.76" font-family="Arial,sans-serif" font-weight="400" font-size="22" text-anchor="middle">Person</text>
+<rect x="671.0" y="127" width="350" height="146" fill="white" stroke="black" stroke-width="2"/>
+<text x="846" y="159.76" font-family="Arial,sans-serif" font-weight="700" font-size="22" text-anchor="middle">Educator application</text>
+<text x="846" y="191.76" font-family="Arial,sans-serif" font-weight="400" font-size="22" text-anchor="middle">Software system</text>
+<text x="846" y="223.76" font-family="Arial,sans-serif" font-weight="400" font-size="22" text-anchor="middle">Private learning records</text>
+<text x="846" y="255.76" font-family="Arial,sans-serif" font-weight="400" font-size="22" text-anchor="middle">and task feedback</text>
+<path d="M255 117L670 167" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="462.5" y="114.0" font-family="Arial,sans-serif" font-weight="400" font-size="21" text-anchor="middle">Answers and practical work</text>
+<path d="M255 280L670 235" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="462.5" y="301.5" font-family="Arial,sans-serif" font-weight="400" font-size="21" text-anchor="middle">Publish lessons and review tasks</text>
+<text x="520" y="366" font-family="Arial,sans-serif" font-weight="400" font-size="21" text-anchor="middle">Arrows show user actions. No outside runtime service is required.</text>
+</svg>

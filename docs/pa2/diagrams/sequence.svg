@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="668" viewBox="0 0 820 668"><defs><marker id="a" orient="auto" markerWidth="8" markerHeight="8" refX="7" refY="3"><path d="M0,0L7,3L0,6Z"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="410.0" y="33" font-family="Arial,sans-serif" font-weight="700" font-size="26" text-anchor="middle">UML sequence / Diagnostic save and retry</text>
+<rect x="5.0" y="53" width="150" height="50" fill="white" stroke="black" stroke-width="2"/>
+<text x="80" y="85.76" font-family="Arial,sans-serif" font-weight="700" font-size="22" text-anchor="middle">Teacher</text>
+<path d="M80 103V616" stroke="black" stroke-dasharray="6 5"/>
+<rect x="190.0" y="53" width="150" height="50" fill="white" stroke="black" stroke-width="2"/>
+<text x="265" y="85.76" font-family="Arial,sans-serif" font-weight="700" font-size="22" text-anchor="middle">WebUI</text>
+<path d="M265 103V616" stroke="black" stroke-dasharray="6 5"/>
+<rect x="401.0" y="53" width="150" height="50" fill="white" stroke="black" stroke-width="2"/>
+<text x="476" y="85.76" font-family="Arial,sans-serif" font-weight="700" font-size="22" text-anchor="middle">Server</text>
+<path d="M476 103V616" stroke="black" stroke-dasharray="6 5"/>
+<rect x="631.0" y="53" width="182" height="50" fill="white" stroke="black" stroke-width="2"/>
+<text x="722" y="85.76" font-family="Arial,sans-serif" font-weight="700" font-size="22" text-anchor="middle">PostgreSQL</text>
+<path d="M722 103V616" stroke="black" stroke-dasharray="6 5"/>
+<path d="M80 139L265 139" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="172.5" y="133.0" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">Enter token</text>
+<path d="M265 172L476 172" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="370.5" y="166.0" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">GET form + token</text>
+<path d="M476 205L265 205" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<text x="370.5" y="199.0" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">9 items + 3 ratings</text>
+<path d="M80 238L265 238" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="172.5" y="232.0" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">Answer, save</text>
+<path d="M265 271L476 271" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="370.5" y="265.0" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">POST + token + key</text>
+<path d="M476 304L722 304" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="599.0" y="298.0" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">BEGIN, insert both</text>
+<path d="M722 337L476 337" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<text x="599.0" y="331.0" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">Event fails</text>
+<path d="M476 370L722 370" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="599.0" y="364.0" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">ROLLBACK</text>
+<path d="M476 403L265 403" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<text x="370.5" y="397.0" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">503, keep draft</text>
+<path d="M80 436L265 436" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="172.5" y="430.0" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">Retry</text>
+<path d="M265 469L476 469" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="370.5" y="463.0" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">Same POST and key</text>
+<path d="M476 502L722 502" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="599.0" y="496.0" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">Insert both, COMMIT</text>
+<path d="M722 535L476 535" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<text x="599.0" y="529.0" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">Attempt ID</text>
+<path d="M476 568L265 568" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<text x="370.5" y="562.0" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">201, ID and rule</text>
+<path d="M265 601L80 601" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<text x="172.5" y="595.0" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">Show module</text>
+<text x="410" y="650" font-family="Arial,sans-serif" font-weight="400" font-size="20" text-anchor="middle">Dashed lines return data. A repeat after commit returns 200 and the same ID.</text>
+</svg>

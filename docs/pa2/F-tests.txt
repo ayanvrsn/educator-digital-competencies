@@ -1,0 +1,98 @@
+Fri Dec 25 00:58:00 +05 2026
+v24.24.0
+
+> educator-digital-competencies@0.1.0 check
+> npm run typecheck && npm test
+
+
+> educator-digital-competencies@0.1.0 typecheck
+> tsc --noEmit
+
+
+> educator-digital-competencies@0.1.0 test
+> node --test tests/*.test.ts
+
+✔ nine scenario answers give separate topic scores and preserve version metadata (9.239583ms)
+✔ client scores and confidence cannot change scenario correctness (0.992ms)
+✔ question order does not change the result or stored answer order (1.289459ms)
+✔ rejects a non-object request: null (0.750834ms)
+✔ rejects a non-object request: [] (1.684666ms)
+✔ rejects a non-object request: "answers" (0.143208ms)
+✔ rejects a non-object request: 42 (0.105875ms)
+✔ an omitted answer produces a field-level error (0.262917ms)
+✔ duplicate and unknown questions are rejected (0.276167ms)
+✔ rejects an invalid option: -1 (0.347791ms)
+✔ rejects an invalid option: 3 (0.144708ms)
+✔ rejects an invalid option: 0.5 (1.670291ms)
+✔ rejects an invalid option: 1 (0.904ms)
+✔ rejects an invalid option: null (0.403959ms)
+✔ rejects an invalid option: NaN (0.49875ms)
+✔ rejects an invalid option: Infinity (0.393792ms)
+✔ all three confidence responses must be valid and present (6.624167ms)
+✔ outdated content cannot silently be rescored with the current answer key (0.212292ms)
+✔ public questions omit the key and cannot mutate the scoring content (0.377833ms)
+✔ recommends the lowest-scoring incomplete module with its score and explanation (4.921083ms)
+✔ a completed module is excluded even when it has the lowest score (0.318625ms)
+✔ equal scores follow M1, M2, M3 order among incomplete modules (0.250125ms)
+✔ no assessment gives a catalogue without a personalised claim (0.188ms)
+✔ all completed modules give review instead of a new learning need (0.203125ms)
+✔ duplicate completed IDs cannot hide a remaining module (0.162916ms)
+✔ confidence has no influence on module selection (0.980667ms)
+✔ rejects missing, out-of-range, fractional and nonnumeric scores (0.663667ms)
+✔ every valid score combination and completion subset respects the selection rule (33.115875ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 538.344042
+
+> test
+> node --test test/http.test.mjs
+
+✔ TC01 / HTTP: anonymous and admin sessions are excluded from the teacher endpoint (94.153625ms)
+✔ TC02 / HTTP: missing answers are rejected before the storage interface (29.063875ms)
+✔ TC02 / HTTP: validated metadata and identity come from scoring and the session (13.096042ms)
+✔ TC01 / HTTP: foreign and unknown records share the same response (21.861916ms)
+✔ TC10 / HTTP: storage error is not reported as a success (9.345416ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 630.877292
+
+> test:postgres
+> node --test test/postgres.test.mjs
+
+✔ TC02+TC10: simultaneous retries leave one attempt and event, then detect changed payload (467.609708ms)
+✔ TC01: ownership is enforced on a PostgreSQL-backed lookup (61.784084ms)
+✔ TC10: event write error rolls back the attempt; unchanged retry can succeed (67.378292ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3566.751959
+
+> test:browser
+> node --test test/browser-smoke.mjs
+
+PostgreSQL 17.12 Chrome 159.0.8154.113
+503 | 12 visible selections retained | 0 attempts, 0 events
+201 then 200 | one key across 3 POSTs | 1 attempt, 1 event | 360 CSS px, no page overflow
+✔ TC02+TC10 | browser keeps draft and request key after database failure (7869.185042ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8855.398125

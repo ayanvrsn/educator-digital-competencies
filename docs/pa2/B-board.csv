@@ -1,0 +1,41 @@
+Issue,Local,Summary,Stage,Priority,Explicit IDs,URL
+EDU-1,W01,W01 — Verify original requirements and final justification,Review,Critical,See original description,https://ayan-educator-diploma.youtrack.cloud/projects/EDU/issues/EDU-1/W01-Verify-original-requirements-and-final-justification
+EDU-2,W02,W02 — Recruit 3-5 school educators,Backlog,Critical,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-2/W02-Recruit-3-5-school-educators
+EDU-3,W03,W03 — Conduct and document user discussions,Backlog,Critical,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-3/W03-Conduct-and-document-user-discussions
+EDU-4,W04,W04 — Validate scope and project proposal,Review,Major,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-4/W04-Validate-scope-and-project-proposal
+EDU-5,W05,W05 — Prepare critical literature review,Review,Major,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-5/W05-Prepare-critical-literature-review
+EDU-6,W06,W06 — Compare existing systems,Review,Major,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-6/W06-Compare-existing-systems
+EDU-7,W07,W07 — Compare key technology alternatives,Review,Major,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-7/W07-Compare-key-technology-alternatives
+EDU-8,W08,W08 — Validate requirements and acceptance criteria,Review,Major,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-8/W08-Validate-requirements-and-acceptance-criteria
+EDU-9,W09,W09 — Review context and use case diagrams,Review,Major,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-9/W09-Review-context-and-use-case-diagrams
+EDU-10,W10,W10 — Review component architecture and data model,Review,Major,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-10/W10-Review-component-architecture-and-data-model
+EDU-11,W11,W11 — Build and check UX prototype,Review,Major,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-11/W11-Build-and-check-UX-prototype
+EDU-12,W12,W12 — Prepare verification and evaluation plan,Review,Major,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-12/W12-Prepare-verification-and-evaluation-plan
+EDU-13,W13,W13 — Create and organise permanent Git repository,Develop,Critical,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-13/W13-Create-and-organise-permanent-Git-repository
+EDU-14,W14,W14 — Create YouTrack project and task board,Review,Critical,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-14/W14-Create-YouTrack-project-and-task-board
+EDU-15,W15,W15 — Obtain supervisor feedback,Backlog,Critical,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-15/W15-Obtain-supervisor-feedback
+EDU-16,W16,W16 — Resolve and record supervisor comments,Backlog,Critical,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-16/W16-Resolve-and-record-supervisor-comments
+EDU-17,W17,W17 — Grant and verify recipient access,Backlog,Critical,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-17/W17-Grant-and-verify-recipient-access
+EDU-18,W18,W18 — Capture authentic tracker screenshots,Review,Major,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-18/W18-Capture-authentic-tracker-screenshots
+EDU-19,W19,W19 — Build and verify consolidated report,Review,Critical,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-19/W19-Build-and-verify-consolidated-report
+EDU-20,W20,W20 — Freeze and tag the first submission,Backlog,Critical,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-20/W20-Freeze-and-tag-the-first-submission
+EDU-21,W21,W21 — Submit form and save receipt,Backlog,Critical,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-21/W21-Submit-form-and-save-receipt
+EDU-22,W22,W22 — Implement teacher and administrator authentication,Backlog,Major,FR01 NFR01,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-22/W22-Implement-teacher-and-administrator-authentication
+EDU-23,W23,"W23 — Implement diagnostic questions, scoring and attempt history",Develop,Major,FR02 FR03 NFR05,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-23/W23-Implement-diagnostic-questions-scoring-and-attempt-history
+EDU-24,W24,W24 — Run pilot and analyse actual evidence,Backlog,Major,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-24/W24-Run-pilot-and-analyse-actual-evidence
+EDU-25,W25,W25 — Revise thesis and prepare defence,Backlog,Normal,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-25/W25-Revise-thesis-and-prepare-defence
+EDU-26,W26,W26 — Create PostgreSQL schema and migration workflow,Backlog,Major,FR01 FR10 NFR05 NFR06,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-26/W26-Create-PostgreSQL-schema-and-migration-workflow
+EDU-28,W27,W27 — Build the three-module catalogue and lesson screens,Backlog,Major,FR05 FR08 FR09,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-28/W27-Build-the-three-module-catalogue-and-lesson-screens
+EDU-27,W28,W28 — Implement versioned content publishing for administrators,Backlog,Major,FR09 NFR01 NFR05,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-27/W28-Implement-versioned-content-publishing-for-administrators
+EDU-29,W29,W29 — Recommend a starting module from diagnostic results,Develop,Major,FR04,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-29/W29-Recommend-a-starting-module-from-diagnostic-results
+EDU-30,W30,W30 — Save and submit practical work for review,Backlog,Major,FR06 FR11 NFR05,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-30/W30-Save-and-submit-practical-work-for-review
+EDU-31,W31,W31 — Review practical work with a rubric and feedback,Backlog,Major,FR07 NFR01,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-31/W31-Review-practical-work-with-a-rubric-and-feedback
+EDU-32,W32,W32 — Show persistent learning progress and review states,Backlog,Major,FR03 FR08 NFR01,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-32/W32-Show-persistent-learning-progress-and-review-states
+EDU-33,W33,W33 — Implement teacher data export and deletion request,Backlog,Major,FR10 FR12 NFR07,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-33/W33-Implement-teacher-data-export-and-deletion-request
+EDU-34,W34,W34 — Export anonymised pilot data with consent controls,Backlog,Major,FR12 NFR01 NFR07,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-34/W34-Export-anonymised-pilot-data-with-consent-controls
+EDU-35,W35,"W35 — Test authorization, ownership and submission consistency",Backlog,Major,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-35/W35-Test-authorization-ownership-and-submission-consistency
+EDU-36,W36,W36 — Test keyboard access and responsive layouts,Backlog,Major,NFR02 NFR03,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-36/W36-Test-keyboard-access-and-responsive-layouts
+EDU-38,W37,W37 — Measure performance and verify backup recovery,Backlog,Major,NFR04 NFR05 NFR08,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-38/W37-Measure-performance-and-verify-backup-recovery
+EDU-37,W38,W38 — Prepare reproducible application setup and staging deployment,Backlog,Major,NFR06,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-37/W38-Prepare-reproducible-application-setup-and-staging-deployment
+EDU-39,W39,W39 — Build the static resource baseline for evaluation,Backlog,Major,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-39/W39-Build-the-static-resource-baseline-for-evaluation
+EDU-40,W40,W40 — Prepare parallel learning tasks and calibrate the rubric,Backlog,Major,See original description,https://ayan-educator-diploma.youtrack.cloud/issue/EDU-40/W40-Prepare-parallel-learning-tasks-and-calibrate-the-rubric

@@ -64,3 +64,7 @@ Never commit secrets, signed personal eligibility documents, identifiable interv
 The backlog now contains 40 actual issues: 30 tagged Diploma (research, design, application development, tests and evaluation) and 10 tagged Submission. The main board filters Diploma. The 19 later tasks have no due dates because the university has not yet announced the pre-defence/defence calendar. See project-management/backlog-guide.txt.
 
 The consolidated report is formatted using GOST 7.32-2017 presentation rules: Times New Roman, 14 pt, 1.5 line spacing, prescribed margins, numbered tables/figures/citations and a linked contents list. The 63-page PDF includes the 11 required sections and appendices with authentic tracker screenshots, observed prototype checks and all 40 work items. It is the analysis/design snapshot prepared before the domain-code commits; current implementation progress is recorded in YouTrack and [the development record](project-management/development-record.md). See tools/README.md for rebuilding. Formatting does not close the missing primary-evidence or supervisor-feedback requirements.
+
+## December PA2 design review
+
+See [docs/pa2](docs/pa2/README.md) for the individual review and [local experiment instructions](docs/pa2/poc/README.md) for the synthetic PostgreSQL test. The October implementation notes describe the earlier baseline. The new PoC is separate from prototype/ and does not establish a completed application or teacher pilot.

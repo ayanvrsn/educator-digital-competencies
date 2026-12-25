@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1190" height="674" viewBox="0 0 1190 674"><defs><marker id="a" orient="auto" markerWidth="8" markerHeight="8" refX="7" refY="3"><path d="M0,0L7,3L0,6Z"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="595.0" y="33" font-family="Arial,sans-serif" font-weight="700" font-size="26" text-anchor="middle">UML data model / Learning records</text>
+<rect x="36.0" y="80" width="268" height="82" fill="white" stroke="black" stroke-width="2"/>
+<text x="170" y="112.76" font-family="Arial,sans-serif" font-weight="700" font-size="19" text-anchor="middle">assessment_event</text>
+<text x="170" y="144.76" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">attempt_id PK, FK</text>
+<rect x="461.0" y="80" width="268" height="82" fill="white" stroke="black" stroke-width="2"/>
+<text x="595" y="112.76" font-family="Arial,sans-serif" font-weight="700" font-size="19" text-anchor="middle">assessment_attempt</text>
+<text x="595" y="144.76" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">attempt_id PK, teacher_id</text>
+<rect x="886.0" y="80" width="268" height="82" fill="white" stroke="black" stroke-width="2"/>
+<text x="1020" y="112.76" font-family="Arial,sans-serif" font-weight="700" font-size="19" text-anchor="middle">QuestionVersion</text>
+<text x="1020" y="144.76" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">content_version PK</text>
+<rect x="36.0" y="280" width="268" height="82" fill="white" stroke="black" stroke-width="2"/>
+<text x="170" y="312.76" font-family="Arial,sans-serif" font-weight="700" font-size="19" text-anchor="middle">Consent</text>
+<text x="170" y="344.76" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">teacher_id FK, status</text>
+<rect x="461.0" y="280" width="268" height="82" fill="white" stroke="black" stroke-width="2"/>
+<text x="595" y="312.76" font-family="Arial,sans-serif" font-weight="700" font-size="19" text-anchor="middle">Account</text>
+<text x="595" y="344.76" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">id PK, role</text>
+<rect x="886.0" y="280" width="268" height="82" fill="white" stroke="black" stroke-width="2"/>
+<text x="1020" y="312.76" font-family="Arial,sans-serif" font-weight="700" font-size="19" text-anchor="middle">Progress</text>
+<text x="1020" y="344.76" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">teacher_id, module_id</text>
+<rect x="36.0" y="480" width="268" height="82" fill="white" stroke="black" stroke-width="2"/>
+<text x="170" y="512.76" font-family="Arial,sans-serif" font-weight="700" font-size="19" text-anchor="middle">Review</text>
+<text x="170" y="544.76" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">submission_id FK, marks</text>
+<rect x="461.0" y="480" width="268" height="82" fill="white" stroke="black" stroke-width="2"/>
+<text x="595" y="512.76" font-family="Arial,sans-serif" font-weight="700" font-size="19" text-anchor="middle">Submission</text>
+<text x="595" y="544.76" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">owner_id FK, version_id</text>
+<rect x="886.0" y="480" width="268" height="82" fill="white" stroke="black" stroke-width="2"/>
+<text x="1020" y="512.76" font-family="Arial,sans-serif" font-weight="700" font-size="19" text-anchor="middle">ModuleVersion</text>
+<text x="1020" y="544.76" font-family="Arial,sans-serif" font-weight="400" font-size="19" text-anchor="middle">version_id PK, rubric</text>
+<path d="M304 120L461 120" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="382.5" y="108.0" font-family="Arial,sans-serif" font-weight="400" font-size="21" text-anchor="middle">1 logs 1</text>
+<path d="M729 120L886 120" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="807.5" y="108.0" font-family="Arial,sans-serif" font-weight="400" font-size="21" text-anchor="middle">* uses 1</text>
+<path d="M304 320L461 320" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="382.5" y="308.0" font-family="Arial,sans-serif" font-weight="400" font-size="21" text-anchor="middle">* binds 1</text>
+<path d="M729 320L886 320" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="807.5" y="308.0" font-family="Arial,sans-serif" font-weight="400" font-size="21" text-anchor="middle">1 tracks *</text>
+<path d="M304 520L461 520" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="382.5" y="508.0" font-family="Arial,sans-serif" font-weight="400" font-size="21" text-anchor="middle">* rates 1</text>
+<path d="M729 520L886 520" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="807.5" y="508.0" font-family="Arial,sans-serif" font-weight="400" font-size="21" text-anchor="middle">* uses 1</text>
+<path d="M595 280L595 162" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="680" y="221.0" font-family="Arial,sans-serif" font-weight="400" font-size="21" text-anchor="middle">1 owns *</text>
+<path d="M595 362L595 480" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="680" y="421.0" font-family="Arial,sans-serif" font-weight="400" font-size="21" text-anchor="middle">1 submits *</text>
+<text x="595" y="612" font-family="Arial,sans-serif" font-weight="400" font-size="21" text-anchor="middle">* means zero or more. Each attempt has a unique (teacher_id, request_key) and records its scoring version.</text>
+<text x="595" y="645" font-family="Arial,sans-serif" font-weight="400" font-size="21" text-anchor="middle">Only the two assessment tables exist in the PoC. Version and account links belong to the target design.</text>
+</svg>

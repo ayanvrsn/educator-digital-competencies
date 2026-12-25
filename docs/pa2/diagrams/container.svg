@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="376" viewBox="0 0 820 376"><defs><marker id="a" orient="auto" markerWidth="8" markerHeight="8" refX="7" refY="3"><path d="M0,0L7,3L0,6Z"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="410.0" y="33" font-family="Arial,sans-serif" font-weight="700" font-size="26" text-anchor="middle">C4 containers / Target and local test</text>
+<rect x="11.0" y="68" width="278" height="114" fill="white" stroke="black" stroke-width="2"/>
+<text x="150" y="100.76" font-family="Arial,sans-serif" font-weight="700" font-size="22" text-anchor="middle">WebUI</text>
+<text x="150" y="132.76" font-family="Arial,sans-serif" font-weight="400" font-size="22" text-anchor="middle">React in browser</text>
+<text x="150" y="164.76" font-family="Arial,sans-serif" font-weight="400" font-size="22" text-anchor="middle">PoC uses demo.html</text>
+<rect x="504.0" y="68" width="302" height="114" fill="white" stroke="black" stroke-width="2"/>
+<text x="655" y="100.76" font-family="Arial,sans-serif" font-weight="700" font-size="22" text-anchor="middle">Server</text>
+<text x="655" y="132.76" font-family="Arial,sans-serif" font-weight="400" font-size="22" text-anchor="middle">Next.js / TypeScript</text>
+<text x="655" y="164.76" font-family="Arial,sans-serif" font-weight="400" font-size="22" text-anchor="middle">PoC uses http.mjs</text>
+<path d="M289 120L503 120" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="396.0" y="112.0" font-family="Arial,sans-serif" font-weight="400" font-size="21" text-anchor="middle">HTTPS / JSON</text>
+<path d="M503 150L289 150" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<text x="396.0" y="177.0" font-family="Arial,sans-serif" font-weight="400" font-size="21" text-anchor="middle">Scores or error</text>
+<rect x="11.0" y="231" width="278" height="82" fill="white" stroke="black" stroke-width="2"/>
+<text x="150" y="263.76" font-family="Arial,sans-serif" font-weight="700" font-size="22" text-anchor="middle">PostgreSQL</text>
+<text x="150" y="295.76" font-family="Arial,sans-serif" font-weight="400" font-size="22" text-anchor="middle">Attempts and events</text>
+<path d="M655 182L655 273" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<path d="M655 273L290 273" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)" stroke-dasharray="none"/>
+<text x="472.5" y="261.0" font-family="Arial,sans-serif" font-weight="400" font-size="23" text-anchor="middle">SQL transaction</text>
+<text x="410" y="354" font-family="Arial,sans-serif" font-weight="700" font-size="22" text-anchor="middle">Highest risk: Server save and retry. Local test uses loopback HTTP.</text>
+</svg>
